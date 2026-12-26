@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lvcas0x1</title>
+  <meta name="description" content="Small, focused open-source tools for macOS, and labs for trying out security.">
+  <meta property="og:title" content="lvcas0x1">
+  <meta property="og:description" content="Small, focused open-source tools for macOS, and labs for trying out security.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="home">
+  <header>
+    <div class="wrap">
+      <a href="#home">lvcas0x1</a>
+      <nav aria-label="Main">
+        <a class="wide" href="#activity">Activity</a>
+        <a href="#labs">Labs</a>
+        <a href="#projects">Projects</a>
+        <a class="wide" href="#install">Install</a>
+        <a class="wide" href="https://github.com/lvcas0x1">GitHub</a>
+        <button id="theme" type="button" aria-label="Use dark theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <div>
+        <h1>Hi, I’m lvcas0x1</h1>
+        <p class="role">Open-source developer</p>
+        <p class="about">I make small, focused tools for macOS and labs for trying out security. Just the parts you need, and nothing you’d have to dig through.</p>
+        <div class="actions">
+          <a class="button" href="#projects">See projects</a>
+          <a href="https://github.com/lvcas0x1">GitHub profile</a>
+        </div>
+      </div>
+      <svg class="avatar" viewBox="0 0 380 370" aria-hidden="true">
+        <path fill="#6e57e0" d="M196 6C268 0 338 38 364 104C390 172 366 250 316 304C272 352 204 378 142 356C76 332 24 276 10 204C-4 132 28 72 84 38C118 17 156 9 196 6Z"/>
+        <path fill="#fff" shape-rendering="crispEdges" d="M133 90h38v38h-38zM209 90h38v38h-38zM95 128h38v38h-38zM171 128h38v38h-38zM247 128h38v38h-38zM95 166h38v38h-38zM133 166h38v38h-38zM171 166h38v38h-38zM209 166h38v38h-38zM247 166h38v38h-38zM95 204h38v38h-38zM133 204h38v38h-38zM209 204h38v38h-38zM247 204h38v38h-38zM133 242h38v38h-38zM209 242h38v38h-38z"/>
+      </svg>
+    </div>
+
+    <section id="activity">
+      <div class="wrap">
+        <div class="heading"><h2>GitHub activity</h2><p>My last 12 months</p></div>
+        <div class="panel">
+          <div class="scroll" id="graph-box" tabindex="0" role="region" aria-label="Contribution graph"><img id="graph" alt="Graph of lvcas0x1’s GitHub contributions over the last 12 months"></div>
+          <p id="graph-fallback" hidden>The graph isn’t loading right now. <a href="https://github.com/lvcas0x1">See it on GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs">
+      <div class="wrap">
+        <div class="heading"><h2>Labs</h2><p>Security experiments you can run on your own machine</p></div>
+        <div id="lab-list"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="heading"><h2>Projects</h2><p>What I’ve built so far</p></div>
+        <div id="filter" role="group" aria-label="Filter projects"></div>
+        <ul id="cards"></ul>
+        <noscript><p>This list needs JavaScript. You can also <a href="https://github.com/lvcas0x1?tab=repositories">browse the repositories on GitHub</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="wrap">
+        <div class="heading"><h2>Installing a Mac app</h2><p>Three steps, the first time only</p></div>
+        <ol class="steps">
+          <li><h3>Open the DMG</h3><p>Download the app from its card, then open the file.</p></li>
+          <li><h3>Drag it to Applications</h3><p>Then open the app from there.</p></li>
+          <li><h3>Click Open Anyway</h3><p>The apps aren’t notarized, so allow the first launch in System Settings, under Privacy &amp; Security.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="banner">
+          <div>
+            <h2>Want to read the code?</h2>
+            <p>Every project here is on GitHub. Look around, open an issue, or fork one.</p>
+            <a class="button" href="https://github.com/lvcas0x1">Open GitHub</a>
+          </div>
+          <svg viewBox="0 0 170 170" aria-hidden="true"><path fill="#fff" shape-rendering="crispEdges" d="M34 0h34v34h-34zM102 0h34v34h-34zM0 34h34v34h-34zM68 34h34v34h-34zM136 34h34v34h-34zM0 68h34v34h-34zM34 68h34v34h-34zM68 68h34v34h-34zM102 68h34v34h-34zM136 68h34v34h-34zM0 102h34v34h-34zM34 102h34v34h-34zM102 102h34v34h-34zM136 102h34v34h-34zM34 136h34v34h-34zM102 136h34v34h-34z"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>lvcas0x1</strong><small>Open-source developer</small></p>
+      <ul>
+        <li><a href="#activity">Activity</a></li>
+        <li><a href="#labs">Labs</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/lvcas0x1">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
